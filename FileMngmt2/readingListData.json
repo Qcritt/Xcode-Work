@@ -1,0 +1,92 @@
+[
+  {
+    "lName" : "Kawell",
+    "fName" : "Greg",
+    "phoneNum" : 2052559082,
+    "city" : "Birmingham",
+    "bDay" : "1962-30-04",
+    "zipCode" : 35229,
+    "streetAddress" : "123 Main St",
+    "state" : "AL"
+  },
+  {
+    "state" : "TN",
+    "streetAddress" : "345 Rain Dr",
+    "bDay" : "1998-08-22",
+    "phoneNum" : 8592582000,
+    "lName" : "Jones",
+    "city" : "Chatanooga",
+    "fName" : "Joe",
+    "zipCode" : 83992
+  },
+  {
+    "zipCode" : 55410,
+    "bDay" : "1995-10-01",
+    "phoneNum" : 5893992045,
+    "lName" : "Kynes",
+    "city" : "Knoxville",
+    "streetAddress" : "345 Rain Dr",
+    "fName" : "Kim",
+    "state" : "TN"
+  },
+  {
+    "city" : "Bloomington",
+    "lName" : "Ericson",
+    "streetAddress" : "456 Grond Cir",
+    "zipCode" : 29330,
+    "bDay" : "1968-05-19",
+    "phoneNum" : 9901948356,
+    "fName" : "Leif",
+    "state" : "MN"
+  },
+  {
+    "fName" : "Boff",
+    "city" : "Savage",
+    "streetAddress" : "567 Shilo Ter",
+    "state" : "MN",
+    "zipCode" : 51033,
+    "lName" : "Cynchelli",
+    "bDay" : "1975-02-14",
+    "phoneNum" : 5438554901
+  },
+  {
+    "phoneNum" : 9903852661,
+    "bDay" : "1805-09-23",
+    "lName" : "Bach",
+    "zipCode" : 91184,
+    "city" : "Germantown",
+    "streetAddress" : "678 Organ Way",
+    "fName" : "Johannes",
+    "state" : "OR"
+  },
+  {
+    "city" : "Jacksonville",
+    "bDay" : "2012-06-05",
+    "fName" : "Andrew",
+    "state" : "FL",
+    "phoneNum" : 6574773011,
+    "streetAddress" : "789 Paisley Park",
+    "zipCode" : 37433,
+    "lName" : "Lowerton"
+  },
+  {
+    "state" : "VA",
+    "city" : "Pottstown",
+    "zipCode" : 22902,
+    "phoneNum" : 3594380392,
+    "bDay" : "1932-04-11",
+    "streetAddress" : "199 8th Ave S",
+    "lName" : "Sodenheim",
+    "fName" : "Stephen"
+  },
+  {
+    "lName" : "Norris",
+    "bDay" : "1978-12-24",
+    "state" : "ID",
+    "zipCode" : 56660,
+    "fName" : "Chuck",
+    "city" : "Chaska",
+    "phoneNum" : 1889436650,
+    "streetAddress" : "542 Harms Way"
+  }
+]

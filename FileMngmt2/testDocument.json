@@ -1,0 +1,92 @@
+[
+  {
+    "phoneNum" : 2052559082,
+    "fName" : "Greg",
+    "lName" : "Kawell",
+    "streetAddress" : "123 Main St",
+    "bDay" : "1962-30-04",
+    "state" : "AL",
+    "city" : "Birmingham",
+    "zipCode" : 35229
+  },
+  {
+    "zipCode" : 83992,
+    "bDay" : "1998-08-22",
+    "city" : "Chatanooga",
+    "lName" : "Jones",
+    "phoneNum" : 8592582000,
+    "streetAddress" : "345 Rain Dr",
+    "fName" : "Joe",
+    "state" : "TN"
+  },
+  {
+    "city" : "Knoxville",
+    "bDay" : "1995-10-01",
+    "state" : "TN",
+    "fName" : "Kim",
+    "lName" : "Kynes",
+    "phoneNum" : 5893992045,
+    "zipCode" : 55410,
+    "streetAddress" : "345 Rain Dr"
+  },
+  {
+    "bDay" : "1968-05-19",
+    "lName" : "Ericson",
+    "phoneNum" : 9901948356,
+    "state" : "MN",
+    "city" : "Bloomington",
+    "zipCode" : 29330,
+    "fName" : "Leif",
+    "streetAddress" : "456 Grond Cir"
+  },
+  {
+    "state" : "MN",
+    "streetAddress" : "567 Shilo Ter",
+    "phoneNum" : 5438554901,
+    "city" : "Savage",
+    "bDay" : "1975-02-14",
+    "fName" : "Boff",
+    "zipCode" : 51033,
+    "lName" : "Cynchelli"
+  },
+  {
+    "fName" : "Johannes",
+    "city" : "Germantown",
+    "streetAddress" : "678 Organ Way",
+    "state" : "OR",
+    "zipCode" : 91184,
+    "bDay" : "1805-09-23",
+    "phoneNum" : 9903852661,
+    "lName" : "Bach"
+  },
+  {
+    "city" : "Jacksonville",
+    "zipCode" : 37433,
+    "state" : "FL",
+    "bDay" : "2012-06-05",
+    "phoneNum" : 6574773011,
+    "lName" : "Lowerton",
+    "fName" : "Andrew",
+    "streetAddress" : "789 Paisley Park"
+  },
+  {
+    "phoneNum" : 3594380392,
+    "fName" : "Stephen",
+    "city" : "Pottstown",
+    "bDay" : "1932-04-11",
+    "lName" : "Sodenheim",
+    "state" : "VA",
+    "zipCode" : 22902,
+    "streetAddress" : "199 8th Ave S"
+  },
+  {
+    "city" : "Chaska",
+    "lName" : "Norris",
+    "phoneNum" : 1889436650,
+    "state" : "ID",
+    "streetAddress" : "542 Harms Way",
+    "zipCode" : 56660,
+    "bDay" : "1978-12-24",
+    "fName" : "Chuck"
+  }
+]
